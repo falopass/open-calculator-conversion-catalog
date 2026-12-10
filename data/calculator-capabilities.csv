@@ -1,0 +1,154 @@
+priority,capability_id,title,family
+P0,conversion.mass,Kilogramos a libras,01 · Conversión de unidades
+P0,conversion.mass,Libras a kilogramos,01 · Conversión de unidades
+P0,conversion.length,Centímetros a pulgadas,01 · Conversión de unidades
+P0,conversion.length,Pulgadas a centímetros,01 · Conversión de unidades
+P0,conversion.length,Metros a pies,01 · Conversión de unidades
+P0,conversion.length,Pies a metros,01 · Conversión de unidades
+P0,conversion.length,Kilómetros a millas,01 · Conversión de unidades
+P0,conversion.length,Millas a kilómetros,01 · Conversión de unidades
+P0,conversion.temperature,Celsius a Fahrenheit,01 · Conversión de unidades
+P0,conversion.temperature,Fahrenheit a Celsius,01 · Conversión de unidades
+P0,conversion.length,Pies a pulgadas,01 · Conversión de unidades
+P0,conversion.length,Pulgadas a pies,01 · Conversión de unidades
+P0,conversion.length,Metros a yardas,01 · Conversión de unidades
+P0,conversion.length,Yardas a metros,01 · Conversión de unidades
+P0,conversion.length,Milímetros a pulgadas,01 · Conversión de unidades
+P0,conversion.length,Pulgadas a milímetros,01 · Conversión de unidades
+P0,conversion.area,Metros cuadrados a pies cuadrados,01 · Conversión de unidades
+P0,conversion.area,Pies cuadrados a metros cuadrados,01 · Conversión de unidades
+P0,conversion.area,Acres a hectáreas,01 · Conversión de unidades
+P0,conversion.area,Hectáreas a acres,01 · Conversión de unidades
+P0,conversion.volume,Litros a galones US,01 · Conversión de unidades
+P0,conversion.volume,Galones US a litros,01 · Conversión de unidades
+P0,conversion.volume,Mililitros a onzas líquidas,01 · Conversión de unidades
+P0,conversion.volume,Onzas líquidas a mililitros,01 · Conversión de unidades
+P0,conversion.cooking,Tazas a mililitros,01 · Conversión de unidades
+P0,conversion.cooking,Mililitros a tazas,01 · Conversión de unidades
+P0,conversion.mass,Gramos a onzas,01 · Conversión de unidades
+P0,conversion.mass,Onzas a gramos,01 · Conversión de unidades
+P0,conversion.mass,Gramos a libras,01 · Conversión de unidades
+P0,conversion.mass,Libras a gramos,01 · Conversión de unidades
+P0,conversion.speed,km/h a mph,01 · Conversión de unidades
+P0,conversion.speed,mph a km/h,01 · Conversión de unidades
+P0,conversion.storage,GB a MB,01 · Conversión de unidades
+P0,conversion.storage,MB a GB,01 · Conversión de unidades
+P0,conversion.storage,TB a GB,01 · Conversión de unidades
+P0,conversion.storage,GB a TB,01 · Conversión de unidades
+P0,conversion.data-rate,Mbps a MB/s,01 · Conversión de unidades
+P0,conversion.data-rate,MB/s a Mbps,01 · Conversión de unidades
+P0,conversion.pressure,PSI a bar,01 · Conversión de unidades
+P0,conversion.pressure,bar a PSI,01 · Conversión de unidades
+P0,conversion.energy,kWh a joules,01 · Conversión de unidades
+P0,conversion.energy,Joules a kWh,01 · Conversión de unidades
+P0,conversion.power,Watts a kilowatts,01 · Conversión de unidades
+P0,conversion.power,Kilowatts a watts,01 · Conversión de unidades
+P0,conversion.angle,Grados a radianes,01 · Conversión de unidades
+P0,conversion.angle,Radianes a grados,01 · Conversión de unidades
+P1,conversion.length,Micrómetros a milímetros,01 · Conversión de unidades
+P1,conversion.length,Nanómetros a micrómetros,01 · Conversión de unidades
+P1,conversion.volume,Metros cúbicos a litros,01 · Conversión de unidades
+P1,conversion.volume,Litros a metros cúbicos,01 · Conversión de unidades
+P1,conversion.volume,Galón imperial a litros,01 · Conversión de unidades
+P1,conversion.volume,Litros a galón imperial,01 · Conversión de unidades
+P1,conversion.cooking,Cucharadas a mililitros,01 · Conversión de unidades
+P1,conversion.cooking,Cucharaditas a mililitros,01 · Conversión de unidades
+P1,conversion.cooking,Tazas a cucharadas,01 · Conversión de unidades
+P1,conversion.cooking,Onzas líquidas a tazas,01 · Conversión de unidades
+P1,conversion.area,Millas cuadradas a km²,01 · Conversión de unidades
+P1,conversion.area,km² a millas cuadradas,01 · Conversión de unidades
+P1,conversion.mass,Toneladas métricas a libras,01 · Conversión de unidades
+P1,conversion.mass,Libras a toneladas métricas,01 · Conversión de unidades
+P1,conversion.force,Newtons a libras-fuerza,01 · Conversión de unidades
+P1,conversion.force,Libras-fuerza a newtons,01 · Conversión de unidades
+P1,conversion.energy,BTU a kWh,01 · Conversión de unidades
+P1,conversion.energy,kWh a BTU,01 · Conversión de unidades
+P1,conversion.fuel,MPG US a L/100km,01 · Conversión de unidades
+P1,conversion.fuel,L/100km a MPG US,01 · Conversión de unidades
+P1,conversion.fuel,km/L a MPG US,01 · Conversión de unidades
+P1,conversion.fuel,MPG UK a L/100km,01 · Conversión de unidades
+P1,conversion.time,Segundos a minutos,01 · Conversión de unidades
+P1,conversion.time,Minutos a horas,01 · Conversión de unidades
+P1,conversion.time,Horas a días,01 · Conversión de unidades
+P1,conversion.time,Días a semanas,01 · Conversión de unidades
+P1,conversion.time,Semanas a meses aproximados,01 · Conversión de unidades
+P1,conversion.time,Días a años aproximados,01 · Conversión de unidades
+P1,conversion.bytes,Bytes a KB,01 · Conversión de unidades
+P1,conversion.bytes,KB a MB,01 · Conversión de unidades
+P1,conversion.bytes,KiB a MiB,01 · Conversión de unidades
+P1,conversion.bytes,GiB a TiB,01 · Conversión de unidades
+P2,conversion.astronomy,Años luz a kilómetros,01 · Conversión de unidades
+P2,conversion.astronomy,AU a kilómetros,01 · Conversión de unidades
+P2,conversion.astronomy,Parsecs a años luz,01 · Conversión de unidades
+P2,conversion.radiation,Gray a rad,01 · Conversión de unidades
+P2,conversion.viscosity,Centipoise a Pa·s,01 · Conversión de unidades
+P2,conversion.density,kg/m³ a lb/ft³,01 · Conversión de unidades
+P0,math.percentage,Calculadora de porcentaje,02 · Matemáticas y números
+P0,math.percentage,X es qué porcentaje de Y,02 · Matemáticas y números
+P0,math.percentage,X% de Y,02 · Matemáticas y números
+P0,math.percentage,Aumento porcentual,02 · Matemáticas y números
+P0,math.percentage,Disminución porcentual,02 · Matemáticas y números
+P0,math.percentage,Diferencia porcentual,02 · Matemáticas y números
+P0,math.percentage,Porcentaje inverso,02 · Matemáticas y números
+P0,math.fraction,Decimal a fracción,02 · Matemáticas y números
+P0,math.fraction,Fracción a porcentaje,02 · Matemáticas y números
+P0,math.fraction,Simplificador de fracciones,02 · Matemáticas y números
+P0,math.fraction,Sumar fracciones,02 · Matemáticas y números
+P0,math.fraction,Restar fracciones,02 · Matemáticas y números
+P0,math.ratio,Calculadora de proporciones,02 · Matemáticas y números
+P0,math.ratio,Simplificador de ratios,02 · Matemáticas y números
+P0,math.average,Promedio,02 · Matemáticas y números
+P0,math.average,Media mediana moda,02 · Matemáticas y números
+P0,math.statistics,Desviación estándar,02 · Matemáticas y números
+P0,math.statistics,Varianza,02 · Matemáticas y números
+P0,math.statistics,Percentil,02 · Matemáticas y números
+P0,math.algebra,Regla de tres,02 · Matemáticas y números
+P0,math.algebra,Resolver ecuación lineal,02 · Matemáticas y números
+P0,math.algebra,Fórmula cuadrática,02 · Matemáticas y números
+P0,math.geometry,Área de círculo,02 · Matemáticas y números
+P0,math.geometry,Circunferencia de círculo,02 · Matemáticas y números
+P0,math.geometry,Área de triángulo,02 · Matemáticas y números
+P0,math.geometry,Área de rectángulo,02 · Matemáticas y números
+P0,math.geometry,Volumen de cilindro,02 · Matemáticas y números
+P0,math.geometry,Volumen de esfera,02 · Matemáticas y números
+P0,math.geometry,Teorema de Pitágoras,02 · Matemáticas y números
+P0,math.scientific,Notación científica,02 · Matemáticas y números
+P0,math.scientific,Calculadora científica,02 · Matemáticas y números
+P0,math.rounding,Redondeo decimal,02 · Matemáticas y números
+P0,math.number,Número primo,02 · Matemáticas y números
+P0,math.number,Factorización prima,02 · Matemáticas y números
+P0,math.number,MCD,02 · Matemáticas y números
+P0,math.number,MCM,02 · Matemáticas y números
+P1,math.combinatorics,Permutaciones,02 · Matemáticas y números
+P1,math.combinatorics,Combinaciones,02 · Matemáticas y números
+P1,math.probability,Probabilidad simple,02 · Matemáticas y números
+P1,math.probability,Probabilidad binomial,02 · Matemáticas y números
+P1,math.logarithm,Logaritmos,02 · Matemáticas y números
+P1,math.exponent,Exponentes y potencias,02 · Matemáticas y números
+P1,math.root,Raíz cuadrada,02 · Matemáticas y números
+P1,math.root,Raíz cúbica,02 · Matemáticas y números
+P1,math.sequence,Secuencia aritmética,02 · Matemáticas y números
+P1,math.sequence,Secuencia geométrica,02 · Matemáticas y números
+P1,math.matrix,Determinante 2x2/3x3,02 · Matemáticas y números
+P1,math.matrix,Multiplicación de matrices,02 · Matemáticas y números
+P1,math.coordinates,Distancia entre dos puntos,02 · Matemáticas y números
+P1,math.coordinates,Punto medio,02 · Matemáticas y números
+P1,math.slope,Pendiente entre puntos,02 · Matemáticas y números
+P1,math.geometry,Área de polígono regular,02 · Matemáticas y números
+P1,math.geometry,Volumen de cono,02 · Matemáticas y números
+P1,math.geometry,Volumen de prisma,02 · Matemáticas y números
+P1,math.trigonometry,Seno coseno tangente,02 · Matemáticas y números
+P1,math.trigonometry,Triángulo rectángulo,02 · Matemáticas y números
+P0,geometry.triangle,Triangle solver,"10 · Educación, ciencia e ingeniería"
+P0,geometry.circle,Circle solver,"10 · Educación, ciencia e ingeniería"
+P0,geometry.rectangle,Rectangle solver,"10 · Educación, ciencia e ingeniería"
+P0,geometry.cylinder,Cylinder solver,"10 · Educación, ciencia e ingeniería"
+P0,geometry.sphere,Sphere solver,"10 · Educación, ciencia e ingeniería"
+P0,stats.zscore,Z-score,"10 · Educación, ciencia e ingeniería"
+P0,stats.confidence,Intervalo de confianza para media básico,"10 · Educación, ciencia e ingeniería"
+P0,stats.correlation,Correlación Pearson,"10 · Educación, ciencia e ingeniería"
+P0,stats.linear,Regresión lineal simple,"10 · Educación, ciencia e ingeniería"
+P0,stats.sample,Tamaño de muestra para proporción,"10 · Educación, ciencia e ingeniería"
+P1,stats.normal,Distribución normal,"10 · Educación, ciencia e ingeniería"
+P1,stats.binomial,Distribución binomial,"10 · Educación, ciencia e ingeniería"
+P1,stats.permutation,Permutaciones/Combinaciones educativa,"10 · Educación, ciencia e ingeniería"

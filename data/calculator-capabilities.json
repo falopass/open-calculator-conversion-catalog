@@ -1,0 +1,923 @@
+{
+  "count": 153,
+  "capabilities": [
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.mass",
+      "title": "Kilogramos a libras",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.mass",
+      "title": "Libras a kilogramos",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.length",
+      "title": "Centímetros a pulgadas",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.length",
+      "title": "Pulgadas a centímetros",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.length",
+      "title": "Metros a pies",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.length",
+      "title": "Pies a metros",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.length",
+      "title": "Kilómetros a millas",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.length",
+      "title": "Millas a kilómetros",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.temperature",
+      "title": "Celsius a Fahrenheit",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.temperature",
+      "title": "Fahrenheit a Celsius",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.length",
+      "title": "Pies a pulgadas",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.length",
+      "title": "Pulgadas a pies",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.length",
+      "title": "Metros a yardas",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.length",
+      "title": "Yardas a metros",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.length",
+      "title": "Milímetros a pulgadas",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.length",
+      "title": "Pulgadas a milímetros",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.area",
+      "title": "Metros cuadrados a pies cuadrados",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.area",
+      "title": "Pies cuadrados a metros cuadrados",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.area",
+      "title": "Acres a hectáreas",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.area",
+      "title": "Hectáreas a acres",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.volume",
+      "title": "Litros a galones US",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.volume",
+      "title": "Galones US a litros",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.volume",
+      "title": "Mililitros a onzas líquidas",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.volume",
+      "title": "Onzas líquidas a mililitros",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.cooking",
+      "title": "Tazas a mililitros",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.cooking",
+      "title": "Mililitros a tazas",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.mass",
+      "title": "Gramos a onzas",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.mass",
+      "title": "Onzas a gramos",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.mass",
+      "title": "Gramos a libras",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.mass",
+      "title": "Libras a gramos",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.speed",
+      "title": "km/h a mph",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.speed",
+      "title": "mph a km/h",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.storage",
+      "title": "GB a MB",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.storage",
+      "title": "MB a GB",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.storage",
+      "title": "TB a GB",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.storage",
+      "title": "GB a TB",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.data-rate",
+      "title": "Mbps a MB/s",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.data-rate",
+      "title": "MB/s a Mbps",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.pressure",
+      "title": "PSI a bar",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.pressure",
+      "title": "bar a PSI",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.energy",
+      "title": "kWh a joules",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.energy",
+      "title": "Joules a kWh",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.power",
+      "title": "Watts a kilowatts",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.power",
+      "title": "Kilowatts a watts",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.angle",
+      "title": "Grados a radianes",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "conversion.angle",
+      "title": "Radianes a grados",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.length",
+      "title": "Micrómetros a milímetros",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.length",
+      "title": "Nanómetros a micrómetros",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.volume",
+      "title": "Metros cúbicos a litros",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.volume",
+      "title": "Litros a metros cúbicos",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.volume",
+      "title": "Galón imperial a litros",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.volume",
+      "title": "Litros a galón imperial",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.cooking",
+      "title": "Cucharadas a mililitros",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.cooking",
+      "title": "Cucharaditas a mililitros",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.cooking",
+      "title": "Tazas a cucharadas",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.cooking",
+      "title": "Onzas líquidas a tazas",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.area",
+      "title": "Millas cuadradas a km²",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.area",
+      "title": "km² a millas cuadradas",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.mass",
+      "title": "Toneladas métricas a libras",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.mass",
+      "title": "Libras a toneladas métricas",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.force",
+      "title": "Newtons a libras-fuerza",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.force",
+      "title": "Libras-fuerza a newtons",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.energy",
+      "title": "BTU a kWh",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.energy",
+      "title": "kWh a BTU",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.fuel",
+      "title": "MPG US a L/100km",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.fuel",
+      "title": "L/100km a MPG US",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.fuel",
+      "title": "km/L a MPG US",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.fuel",
+      "title": "MPG UK a L/100km",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.time",
+      "title": "Segundos a minutos",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.time",
+      "title": "Minutos a horas",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.time",
+      "title": "Horas a días",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.time",
+      "title": "Días a semanas",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.time",
+      "title": "Semanas a meses aproximados",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.time",
+      "title": "Días a años aproximados",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.bytes",
+      "title": "Bytes a KB",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.bytes",
+      "title": "KB a MB",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.bytes",
+      "title": "KiB a MiB",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "conversion.bytes",
+      "title": "GiB a TiB",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P2",
+      "capabilityId": "conversion.astronomy",
+      "title": "Años luz a kilómetros",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P2",
+      "capabilityId": "conversion.astronomy",
+      "title": "AU a kilómetros",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P2",
+      "capabilityId": "conversion.astronomy",
+      "title": "Parsecs a años luz",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P2",
+      "capabilityId": "conversion.radiation",
+      "title": "Gray a rad",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P2",
+      "capabilityId": "conversion.viscosity",
+      "title": "Centipoise a Pa·s",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P2",
+      "capabilityId": "conversion.density",
+      "title": "kg/m³ a lb/ft³",
+      "family": "01 · Conversión de unidades"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.percentage",
+      "title": "Calculadora de porcentaje",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.percentage",
+      "title": "X es qué porcentaje de Y",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.percentage",
+      "title": "X% de Y",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.percentage",
+      "title": "Aumento porcentual",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.percentage",
+      "title": "Disminución porcentual",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.percentage",
+      "title": "Diferencia porcentual",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.percentage",
+      "title": "Porcentaje inverso",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.fraction",
+      "title": "Decimal a fracción",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.fraction",
+      "title": "Fracción a porcentaje",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.fraction",
+      "title": "Simplificador de fracciones",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.fraction",
+      "title": "Sumar fracciones",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.fraction",
+      "title": "Restar fracciones",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.ratio",
+      "title": "Calculadora de proporciones",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.ratio",
+      "title": "Simplificador de ratios",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.average",
+      "title": "Promedio",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.average",
+      "title": "Media mediana moda",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.statistics",
+      "title": "Desviación estándar",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.statistics",
+      "title": "Varianza",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.statistics",
+      "title": "Percentil",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.algebra",
+      "title": "Regla de tres",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.algebra",
+      "title": "Resolver ecuación lineal",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.algebra",
+      "title": "Fórmula cuadrática",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.geometry",
+      "title": "Área de círculo",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.geometry",
+      "title": "Circunferencia de círculo",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.geometry",
+      "title": "Área de triángulo",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.geometry",
+      "title": "Área de rectángulo",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.geometry",
+      "title": "Volumen de cilindro",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.geometry",
+      "title": "Volumen de esfera",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.geometry",
+      "title": "Teorema de Pitágoras",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.scientific",
+      "title": "Notación científica",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.scientific",
+      "title": "Calculadora científica",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.rounding",
+      "title": "Redondeo decimal",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.number",
+      "title": "Número primo",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.number",
+      "title": "Factorización prima",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.number",
+      "title": "MCD",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "math.number",
+      "title": "MCM",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "math.combinatorics",
+      "title": "Permutaciones",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "math.combinatorics",
+      "title": "Combinaciones",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "math.probability",
+      "title": "Probabilidad simple",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "math.probability",
+      "title": "Probabilidad binomial",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "math.logarithm",
+      "title": "Logaritmos",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "math.exponent",
+      "title": "Exponentes y potencias",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "math.root",
+      "title": "Raíz cuadrada",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "math.root",
+      "title": "Raíz cúbica",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "math.sequence",
+      "title": "Secuencia aritmética",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "math.sequence",
+      "title": "Secuencia geométrica",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "math.matrix",
+      "title": "Determinante 2x2/3x3",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "math.matrix",
+      "title": "Multiplicación de matrices",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "math.coordinates",
+      "title": "Distancia entre dos puntos",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "math.coordinates",
+      "title": "Punto medio",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "math.slope",
+      "title": "Pendiente entre puntos",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "math.geometry",
+      "title": "Área de polígono regular",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "math.geometry",
+      "title": "Volumen de cono",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "math.geometry",
+      "title": "Volumen de prisma",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "math.trigonometry",
+      "title": "Seno coseno tangente",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "math.trigonometry",
+      "title": "Triángulo rectángulo",
+      "family": "02 · Matemáticas y números"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "geometry.triangle",
+      "title": "Triangle solver",
+      "family": "10 · Educación, ciencia e ingeniería"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "geometry.circle",
+      "title": "Circle solver",
+      "family": "10 · Educación, ciencia e ingeniería"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "geometry.rectangle",
+      "title": "Rectangle solver",
+      "family": "10 · Educación, ciencia e ingeniería"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "geometry.cylinder",
+      "title": "Cylinder solver",
+      "family": "10 · Educación, ciencia e ingeniería"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "geometry.sphere",
+      "title": "Sphere solver",
+      "family": "10 · Educación, ciencia e ingeniería"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "stats.zscore",
+      "title": "Z-score",
+      "family": "10 · Educación, ciencia e ingeniería"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "stats.confidence",
+      "title": "Intervalo de confianza para media básico",
+      "family": "10 · Educación, ciencia e ingeniería"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "stats.correlation",
+      "title": "Correlación Pearson",
+      "family": "10 · Educación, ciencia e ingeniería"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "stats.linear",
+      "title": "Regresión lineal simple",
+      "family": "10 · Educación, ciencia e ingeniería"
+    },
+    {
+      "priority": "P0",
+      "capabilityId": "stats.sample",
+      "title": "Tamaño de muestra para proporción",
+      "family": "10 · Educación, ciencia e ingeniería"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "stats.normal",
+      "title": "Distribución normal",
+      "family": "10 · Educación, ciencia e ingeniería"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "stats.binomial",
+      "title": "Distribución binomial",
+      "family": "10 · Educación, ciencia e ingeniería"
+    },
+    {
+      "priority": "P1",
+      "capabilityId": "stats.permutation",
+      "title": "Permutaciones/Combinaciones educativa",
+      "family": "10 · Educación, ciencia e ingeniería"
+    }
+  ]
+}
